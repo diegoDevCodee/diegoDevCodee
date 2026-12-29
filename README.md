@@ -1,6 +1,6 @@
-<img src="./header.svg" alt="Diego Polanco. I build products end to end." width="100%">
+<img src="./cover.svg" alt="Diego Polanco. I build products end to end." width="100%">
 
-I cofounded [Highstack Labs](https://github.com/Highstack-Labs), where I build our products across Angular, NestJS and PostgreSQL. I am also a senior Angular developer at [Makers Club](https://makersclub.team), where I have worked since 2023. Based in Cuenca, Ecuador.
+I cofounded [Highstack Labs](https://github.com/Highstack-Labs), where I build our products across Angular, NestJS and PostgreSQL. I am also Product Owner at [Makers Club](https://makersclub.team), where I have worked since 2023. Based in Cuenca, Ecuador.
 
 ## At Highstack Labs
 
@@ -19,7 +19,7 @@ Online booking and staff calendars for appointment-based businesses. I work on b
 ## At Makers Club
 
 **BrandBot** · private<br>
-Platform for AI agents and chatbots used in Europe and Ecuador. This is my main work there: Angular front ends built on signals and a shared design system.
+Platform for AI agents and chatbots used in Europe and Ecuador. This is my main project there, and I have also built Angular front ends for it.
 
 **PrimeControl** · private<br>
 Construction management. I built modules for tracking resources and scheduling tasks.
