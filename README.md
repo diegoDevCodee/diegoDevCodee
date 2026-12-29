@@ -18,17 +18,20 @@ Online booking and staff calendars for appointment-based businesses. I work on b
 
 ## At Makers Club
 
-**BrandBot** · private<br>
-Platform for AI agents and chatbots used in Europe and Ecuador. This is my main project there, and I have also built Angular front ends for it.
+**[Brandbot](https://brandbot.ch)** · private<br>
+Swiss platform for building and running AI assistants. I am the main contributor to its Angular web app.
+
+**[Agent Knowledge](https://web.brandbot.ch/en/products/agent-knowledge/)** · private<br>
+Where teams write, check and publish the knowledge their agents answer from. I wrote the product definition and led development of Agent CMS, the React editor it grew out of.
+
+**[Agent Mail](https://web.brandbot.ch/en/products/agent-mail/)** · private<br>
+Mail client with rules, AI summaries and suggested replies. I worked on the version 2 interface and the Mac app.
+
+**Brandbot chat and landing pages** · private<br>
+Angular web components that put the assistant on client websites. I contributed to both.
 
 **PrimeControl** · private<br>
-Construction management. I built modules for tracking resources and scheduling tasks.
-
-**OKF Studio** · private<br>
-Editor that turns Markdown files into a validated documentation bundle. It runs entirely in the browser, with React and IndexedDB.
-
-**Medicamenta** · private<br>
-Medical product catalog for healthcare professionals.
+Business management platform, also used for construction. I built the sales offers module and worked on purchase offers, campaigns and message history.
 
 ## On my own
 
